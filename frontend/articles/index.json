@@ -1,5 +1,10 @@
 [
   {
+    "title": "How retrieval-augmented generation (RAG) works",
+    "file": "2026-12-03-how-retrieval-augmented-generation-rag-works.md",
+    "date": "2026-12-03"
+  },
+  {
     "title": "Fine-tuning vs prompt engineering: when to use which",
     "file": "2026-12-01-fine-tuning-vs-prompt-engineering-when-to-use-which.md",
     "date": "2026-12-01"
