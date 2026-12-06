@@ -1,5 +1,10 @@
 [
   {
+    "title": "Fine-tuning vs prompt engineering: when to use which",
+    "file": "2026-12-06-fine-tuning-vs-prompt-engineering-when-to-use-which.md",
+    "date": "2026-12-06"
+  },
+  {
     "title": "Vector databases and how similarity search works",
     "file": "2026-12-05-vector-databases-and-how-similarity-search-works.md",
     "date": "2026-12-05"
