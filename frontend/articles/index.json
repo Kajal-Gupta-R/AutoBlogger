@@ -1,5 +1,10 @@
 [
   {
+    "title": "Embeddings: turning text into numbers that capture meaning",
+    "file": "2026-12-18-embeddings-turning-text-into-numbers-that-capture-meaning.md",
+    "date": "2026-12-18"
+  },
+  {
     "title": "Evaluating LLM applications in production",
     "file": "2026-12-17-evaluating-llm-applications-in-production.md",
     "date": "2026-12-17"
