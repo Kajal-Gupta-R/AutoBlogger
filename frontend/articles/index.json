@@ -1,5 +1,10 @@
 [
   {
+    "title": "Embeddings: turning text into numbers that capture meaning",
+    "file": "2026-12-25-embeddings-turning-text-into-numbers-that-capture-meaning.md",
+    "date": "2026-12-25"
+  },
+  {
     "title": "Vector databases and how similarity search works",
     "file": "2026-12-24-vector-databases-and-how-similarity-search-works.md",
     "date": "2026-12-24"
