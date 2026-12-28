@@ -1,5 +1,10 @@
 [
   {
+    "title": "Fine-tuning vs prompt engineering: when to use which",
+    "file": "2026-12-28-fine-tuning-vs-prompt-engineering-when-to-use-which.md",
+    "date": "2026-12-28"
+  },
+  {
     "title": "Evaluating LLM applications in production",
     "file": "2026-12-27-evaluating-llm-applications-in-production.md",
     "date": "2026-12-27"
