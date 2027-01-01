@@ -1,6 +1,11 @@
 [
   {
     "title": "How LangGraph models agent workflows as graphs",
+    "file": "2027-01-01-how-langgraph-models-agent-workflows-as-graphs.md",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "How LangGraph models agent workflows as graphs",
     "file": "2026-12-31-how-langgraph-models-agent-workflows-as-graphs.md",
     "date": "2026-12-31"
   },
